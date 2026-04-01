@@ -1,3 +1,6 @@
+config BANANA_SPW
+	bool
+
 config SUN4M
     bool
     default y
@@ -23,6 +26,13 @@ config LEON3
     default y
     depends on SPARC && !SPARC64
     select GRLIB
+
+config GR712RC
+    bool
+    default y
+    depends on SPARC && !SPARC64
+    select GRLIB
+    select BANANA_SPW
 
 config GRLIB
     bool
